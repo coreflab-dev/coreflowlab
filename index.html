@@ -282,7 +282,7 @@
           01 Model rada
         </button>
         <button type="button" onclick="switchTab('projekti')" data-nav="projekti" class="fast-nav-pill px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
-          02 Šta smo radili (14)
+          02 Šta smo radili (15)
         </button>
         <button type="button" onclick="switchTab('kontakt')" data-nav="kontakt" class="fast-nav-pill px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
           03 Pošalji upit
@@ -299,7 +299,7 @@
           <span class="text-xs font-mono">→</span>
         </button>
         <button type="button" onclick="selectMobileTab('projekti')" data-mnav="projekti" class="mobile-v-item w-full flex items-center justify-between px-4 py-3 rounded-xl text-sm font-bold bg-slate-100 text-slate-800 hover:bg-slate-200 transition">
-          <span>02 • Šta smo radili (14)</span>
+          <span>02 • Šta smo radili (15)</span>
           <span class="text-xs font-mono">→</span>
         </button>
         <button type="button" onclick="selectMobileTab('kontakt')" data-mnav="kontakt" class="mobile-v-item w-full flex items-center justify-between px-4 py-3 rounded-xl text-sm font-bold bg-slate-100 text-slate-800 hover:bg-slate-200 transition">
@@ -388,7 +388,7 @@
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
         <div>
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-50 border border-cyan-200 text-xs font-mono text-cyan-700 font-bold mb-2">
-            02 • ŠTA SMO RADILI (14)
+            02 • ŠTA SMO RADILI (15)
           </div>
           <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Šta smo radili</h2>
           <p class="text-slate-600 text-sm mt-1">
@@ -397,7 +397,7 @@
         </div>
 
         <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2">
-          <button type="button" onclick="filterProjects('all', this)" class="proj-filter px-3.5 py-2 rounded-xl text-xs font-extrabold bg-cyan-600 text-white">✓ Svi (14)</button>
+          <button type="button" onclick="filterProjects('all', this)" class="proj-filter px-3.5 py-2 rounded-xl text-xs font-extrabold bg-cyan-600 text-white">✓ Svi (15)</button>
           <button type="button" onclick="filterProjects('web', this)" class="proj-filter px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 border border-slate-300 hover:border-slate-400">Web</button>
           <button type="button" onclick="filterProjects('industrija', this)" class="proj-filter px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 border border-slate-300 hover:border-slate-400">Pogon & .APK</button>
           <button type="button" onclick="filterProjects('auto_live', this)" class="proj-filter px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 border border-slate-300 hover:border-slate-400">Auto & Live</button>
@@ -642,6 +642,23 @@
             <button type="button" onclick="askAboutProject('Slično kao Evidencija Radnog Vremena')" class="text-xs font-bold text-slate-900 bg-slate-100 hover:bg-cyan-600 hover:text-white px-3 py-1.5 rounded-lg transition">Upit →</button>
           </div>
         </div>
+
+        <div data-cat="web" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-cyan-500 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono mb-1.5">
+              <span class="text-cyan-700 font-bold">REZERVACIJE & WHATSAPP</span>
+              <span class="text-slate-500">Web / Template</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900">Online Booking</h3>
+            <p class="text-slate-600 text-sm mt-1.5">
+              Online rezervacija i upravljanje terminima, pregled slobodnih termina, potvrda u realnom vremenu, slanje odgovora na WhatsApp jednim klikom i prilagođavanje nazivu radnje i brendu.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between gap-2">
+            <a href="https://www.tiktok.com/@core.flow.lab?_r=1&_t=ZS-9BclbsUc4gf" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-300 px-3 py-1.5 rounded-lg transition">▶ TikTok</a>
+            <button type="button" onclick="askAboutProject('Slično kao Online Booking')" class="text-xs font-bold text-slate-900 bg-slate-100 hover:bg-cyan-600 hover:text-white px-3 py-1.5 rounded-lg transition">Upit →</button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -787,7 +804,7 @@
     const VALID_TABS = ["usluge", "projekti", "kontakt", "shop"];
     const TAB_LABELS = {
       usluge: "01 • Model rada",
-      projekti: "02 • Šta smo radili (14)",
+      projekti: "02 • Šta smo radili (15)",
       kontakt: "03 • Pošalji upit",
       shop: "04 • Digital Shop"
     };

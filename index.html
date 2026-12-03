@@ -282,7 +282,7 @@
           01 Model rada
         </button>
         <button type="button" onclick="switchTab('projekti')" data-nav="projekti" class="fast-nav-pill px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
-          02 Šta smo radili (15)
+          02 Šta smo radili (16)
         </button>
         <button type="button" onclick="switchTab('kontakt')" data-nav="kontakt" class="fast-nav-pill px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
           03 Pošalji upit
@@ -299,7 +299,7 @@
           <span class="text-xs font-mono">→</span>
         </button>
         <button type="button" onclick="selectMobileTab('projekti')" data-mnav="projekti" class="mobile-v-item w-full flex items-center justify-between px-4 py-3 rounded-xl text-sm font-bold bg-slate-100 text-slate-800 hover:bg-slate-200 transition">
-          <span>02 • Šta smo radili (15)</span>
+          <span>02 • Šta smo radili (16)</span>
           <span class="text-xs font-mono">→</span>
         </button>
         <button type="button" onclick="selectMobileTab('kontakt')" data-mnav="kontakt" class="mobile-v-item w-full flex items-center justify-between px-4 py-3 rounded-xl text-sm font-bold bg-slate-100 text-slate-800 hover:bg-slate-200 transition">
@@ -325,7 +325,7 @@
 
   <main id="swipeContainer" class="flex-1 min-w-0">
 
-    <!-- STRANICA 01: MODEL RADA (SAMO KRATAK OPIS + 01 WEB TEMPLATE, 02 MOBILNI ALATI, 03 DOMENA I HOSTING) -->
+    <!-- STRANICA 01: MODEL RADA -->
     <section id="tab-usluge" class="tab-panel active p-4 sm:p-8 lg:p-10 max-w-5xl mx-auto space-y-6">
       <div>
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-50 border border-cyan-200 text-xs font-mono text-cyan-700 font-bold mb-2.5">
@@ -383,12 +383,12 @@
       </div>
     </section>
 
-    <!-- STRANICA 02: ŠTA SMO RADILI -->
+    <!-- STRANICA 02: ŠTA SMO RADILI (NAJNOVIJE UVIJEK NA VRHU) -->
     <section id="tab-projekti" class="tab-panel p-4 sm:p-8 lg:p-10 max-w-6xl mx-auto">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
         <div>
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-50 border border-cyan-200 text-xs font-mono text-cyan-700 font-bold mb-2">
-            02 • ŠTA SMO RADILI (15)
+            02 • ŠTA SMO RADILI (16)
           </div>
           <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Šta smo radili</h2>
           <p class="text-slate-600 text-sm mt-1">
@@ -397,7 +397,7 @@
         </div>
 
         <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2">
-          <button type="button" onclick="filterProjects('all', this)" class="proj-filter px-3.5 py-2 rounded-xl text-xs font-extrabold bg-cyan-600 text-white">✓ Svi (15)</button>
+          <button type="button" onclick="filterProjects('all', this)" class="proj-filter px-3.5 py-2 rounded-xl text-xs font-extrabold bg-cyan-600 text-white">✓ Svi (16)</button>
           <button type="button" onclick="filterProjects('web', this)" class="proj-filter px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 border border-slate-300 hover:border-slate-400">Web</button>
           <button type="button" onclick="filterProjects('industrija', this)" class="proj-filter px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 border border-slate-300 hover:border-slate-400">Pogon & .APK</button>
           <button type="button" onclick="filterProjects('auto_live', this)" class="proj-filter px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 border border-slate-300 hover:border-slate-400">Auto & Live</button>
@@ -405,6 +405,48 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="projectsGrid">
+        <!-- 1. PANIK TASTER -->
+        <div data-cat="web" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-rose-600 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono mb-1.5">
+              <span class="text-rose-700 font-bold">BRZA POMOĆ • GOOGLE SCRIPT</span>
+              <span class="text-slate-500">3 KM • +1 KM/korisnik</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900">PANIK TASTER</h3>
+            <p class="text-slate-600 text-sm mt-1.5">
+              Jedno veliko dugme (<strong>HITAN PROBLEM</strong>) na telefonu preko <strong>Google Scripta</strong> šalje obavijest odgovornoj osobi sa vremenom i lokacijom (kad je uključena) uz brzu opciju za WhatsApp.
+            </p>
+            <ul class="text-xs text-slate-600 mt-2.5 space-y-1 list-disc pl-4">
+              <li><strong>Za koga i čemu služi:</strong> Mirniji san za porodicu, jednostavno za starije osobe, poseban link na ekranu telefona, te za samostalni rad i teren.</li>
+              <li><strong>Cijena:</strong> Otključavanje <strong>3 KM</strong> (uključen 1 korisnik), svaki novi korisnik <strong>1 KM</strong> — jednokratan trošak, koristi Google Script, klijent sebi obezbjeđuje vlastiti domen ili hosting po želji.</li>
+              <li><strong>Napomena:</strong> Služi za brzu obavijest određenoj kontakt osobi i ne zamjenjuje hitne službe.</li>
+            </ul>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between gap-2">
+            <a href="https://www.tiktok.com/@core.flow.lab?_r=1&_t=ZS-9BclbsUc4gf" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-300 px-3 py-1.5 rounded-lg transition">▶ TikTok</a>
+            <button type="button" onclick="askAboutProject('Slično kao PANIK TASTER')" class="text-xs font-bold text-slate-900 bg-slate-100 hover:bg-cyan-600 hover:text-white px-3 py-1.5 rounded-lg transition">Narudžba / Upit →</button>
+          </div>
+        </div>
+
+        <!-- 2. ONLINE BOOKING -->
+        <div data-cat="web" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-cyan-500 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono mb-1.5">
+              <span class="text-cyan-700 font-bold">REZERVACIJE & WHATSAPP</span>
+              <span class="text-slate-500">Web / Template</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900">Online Booking</h3>
+            <p class="text-slate-600 text-sm mt-1.5">
+              Online rezervacija i upravljanje terminima, pregled slobodnih termina, potvrda u realnom vremenu, slanje odgovora na WhatsApp jednim klikom i prilagođavanje nazivu radnje i brendu.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between gap-2">
+            <a href="https://www.tiktok.com/@core.flow.lab?_r=1&_t=ZS-9BclbsUc4gf" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-300 px-3 py-1.5 rounded-lg transition">▶ TikTok</a>
+            <button type="button" onclick="askAboutProject('Slično kao Online Booking')" class="text-xs font-bold text-slate-900 bg-slate-100 hover:bg-cyan-600 hover:text-white px-3 py-1.5 rounded-lg transition">Upit →</button>
+          </div>
+        </div>
+
+        <!-- 3. EVIDENCIJA OSNOVNIH SREDSTAVA -->
         <div data-cat="industrija" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-cyan-400 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs font-mono mb-1.5">
@@ -422,6 +464,7 @@
           </div>
         </div>
 
+        <!-- 4. PAINT MANAGER -->
         <div data-cat="industrija" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-cyan-400 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs font-mono mb-1.5">
@@ -439,6 +482,7 @@
           </div>
         </div>
 
+        <!-- 5. WEB SAJTOVI I PORTFOLIJI -->
         <div data-cat="web" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-sky-400 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs font-mono mb-1.5">
@@ -456,6 +500,7 @@
           </div>
         </div>
 
+        <!-- 6. PRODUCTION DASHBOARD -->
         <div data-cat="industrija" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-cyan-500 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs font-mono mb-1.5">
@@ -473,6 +518,7 @@
           </div>
         </div>
 
+        <!-- 7. EVIDENCIJA ZASTOJA -->
         <div data-cat="industrija" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-rose-500 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs font-mono mb-1.5">
@@ -490,6 +536,7 @@
           </div>
         </div>
 
+        <!-- 8. QR REPORT -->
         <div data-cat="industrija" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-teal-400 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs font-mono mb-1.5">
@@ -507,6 +554,7 @@
           </div>
         </div>
 
+        <!-- 9. MATERIAL ORDER TRACKER -->
         <div data-cat="industrija" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-sky-500 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs font-mono mb-1.5">
@@ -524,6 +572,7 @@
           </div>
         </div>
 
+        <!-- 10. PART IMAGE MATCHER -->
         <div data-cat="industrija" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-indigo-400 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs font-mono mb-1.5">
@@ -541,6 +590,7 @@
           </div>
         </div>
 
+        <!-- 11. GUŽVA UŽIVO -->
         <div data-cat="auto_live" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-emerald-500 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs font-mono mb-1.5">
@@ -558,6 +608,7 @@
           </div>
         </div>
 
+        <!-- 12. AUTOKARTON -->
         <div data-cat="auto_live" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-emerald-500 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs font-mono mb-1.5">
@@ -575,6 +626,7 @@
           </div>
         </div>
 
+        <!-- 13. RADNI NALOG U DŽEPU -->
         <div data-cat="industrija" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-cyan-500 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs font-mono mb-1.5">
@@ -592,6 +644,7 @@
           </div>
         </div>
 
+        <!-- 14. PAMETNA AUTO NALJEPNICA -->
         <div data-cat="auto_live" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-emerald-500 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs font-mono mb-1.5">
@@ -609,6 +662,7 @@
           </div>
         </div>
 
+        <!-- 15. TASK MANAGER ZA RADIONICE -->
         <div data-cat="industrija" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-teal-400 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs font-mono mb-1.5">
@@ -626,6 +680,7 @@
           </div>
         </div>
 
+        <!-- 16. EVIDENCIJA RADNOG VREMENA -->
         <div data-cat="industrija" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-sky-500 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs font-mono mb-1.5">
@@ -640,23 +695,6 @@
           <div class="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between gap-2">
             <a href="https://www.tiktok.com/@core.flow.lab?_r=1&_t=ZS-9BclbsUc4gf" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-300 px-3 py-1.5 rounded-lg transition">▶ TikTok</a>
             <button type="button" onclick="askAboutProject('Slično kao Evidencija Radnog Vremena')" class="text-xs font-bold text-slate-900 bg-slate-100 hover:bg-cyan-600 hover:text-white px-3 py-1.5 rounded-lg transition">Upit →</button>
-          </div>
-        </div>
-
-        <div data-cat="web" class="project-card card-box rounded-2xl p-5 border-l-4 border-l-cyan-500 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between text-xs font-mono mb-1.5">
-              <span class="text-cyan-700 font-bold">REZERVACIJE & WHATSAPP</span>
-              <span class="text-slate-500">Web / Template</span>
-            </div>
-            <h3 class="text-lg font-bold text-slate-900">Online Booking</h3>
-            <p class="text-slate-600 text-sm mt-1.5">
-              Online rezervacija i upravljanje terminima, pregled slobodnih termina, potvrda u realnom vremenu, slanje odgovora na WhatsApp jednim klikom i prilagođavanje nazivu radnje i brendu.
-            </p>
-          </div>
-          <div class="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between gap-2">
-            <a href="https://www.tiktok.com/@core.flow.lab?_r=1&_t=ZS-9BclbsUc4gf" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-300 px-3 py-1.5 rounded-lg transition">▶ TikTok</a>
-            <button type="button" onclick="askAboutProject('Slično kao Online Booking')" class="text-xs font-bold text-slate-900 bg-slate-100 hover:bg-cyan-600 hover:text-white px-3 py-1.5 rounded-lg transition">Upit →</button>
           </div>
         </div>
       </div>
@@ -804,7 +842,7 @@
     const VALID_TABS = ["usluge", "projekti", "kontakt", "shop"];
     const TAB_LABELS = {
       usluge: "01 • Model rada",
-      projekti: "02 • Šta smo radili (15)",
+      projekti: "02 • Šta smo radili (16)",
       kontakt: "03 • Pošalji upit",
       shop: "04 • Digital Shop"
     };
